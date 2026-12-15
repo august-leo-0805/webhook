@@ -1,0 +1,22 @@
+# 환경변수 파일 (가장 중요: 시크릿 키, 토큰 유출 방지)
+.env
+.env.*
+!.env.example
+
+# Python 캐시 및 빌드 파일
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 가상환경
+venv/
+.venv/
+env/
+ENV/
+
+# IDE 및 OS 설정 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
